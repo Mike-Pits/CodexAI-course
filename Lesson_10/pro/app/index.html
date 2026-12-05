@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Проверка промпта продавца</title><link rel="stylesheet" href="style.css"><script src="data.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<header><div><span class="eyebrow">АВТОПРОМПТИНГ · PRO</span><h1>Проверка промпта продавца</h1></div><span class="tag">Сохранённые диалоги моделей</span></header>
+<main>
+<aside class="panel controls"><h2>Условия проверки</h2><label for="scenario">Сценарий клиента</label><select id="scenario"></select><label for="version">Версия промпта</label><select id="version"><option value="initial">Первоначальная</option><option value="final">Финальная</option></select><p id="test-note" class="note"></p><button id="show-prompt" type="button">Посмотреть промпт</button><h3 id="scenario-title"></h3><p id="goal"></p><div id="constraints"></div><h3>Критерии успеха</h3><ol id="criteria"></ol><details><summary>Предложение школы</summary><div id="product"></div></details></aside>
+<section class="panel conversation"><div class="section-head"><h2>Диалог целиком</h2><span id="turn-count" class="tag"></span></div><p class="muted">Terra — клиент · Luna — продавец<br>Прокрутите, чтобы прочитать все реплики</p><div id="dialogue" tabindex="0" aria-label="Полный диалог"></div></section>
+<section class="panel evaluation"><div class="section-head"><h2>Оценка Sol</h2><div id="total" aria-live="polite"></div></div><div id="evaluation" tabindex="0" aria-label="Оценка и замечания"></div></section>
+<section class="panel comparison"><div class="section-head"><h2>Сравнение до и после</h2><span class="muted">Одинаковые сценарии и критерии · максимум 6 баллов</span></div><div id="comparison"></div></section>
+</main>
+<dialog id="prompt-dialog" aria-labelledby="prompt-title"><div class="section-head"><h2 id="prompt-title">Промпт продавца</h2><button id="close-prompt" type="button" autofocus>Закрыть</button></div><pre id="prompt-text"></pre></dialog>
+</body></html>

@@ -1,0 +1,10 @@
+{
+  "created_at_utc": "2026-11-28T13:57:36.814264+00:00",
+  "files_sha256": {
+    "pro/product.json": "80080af7d12afa7c8dff19b28c15db2e9b7296fccb6a844cbc0901fc3bd8cf47",
+    "pro/prompts/initial.txt": "d0ae98f49870f07b7c242b4e302c8c362c7d4b35b94fe000c3a37b011a36f07b",
+    "pro/scenarios/S1.json": "afa3aa915ff29b1e41d293cc7b1c460991cfaca377f15d6b280a274b2cb26fdc",
+    "pro/scenarios/S2.json": "63e8a172b76c493c6d9ad7d4ea54e32cb5a4390e9a395992d7c0e2c3e5d50c5f",
+    "pro/holdout/S3.json": "e921d76cb0351ff6d2a7316611ec8ecca3b39f69bdf1e2e5ecbf1c0b84cf5683"
+  }
+}

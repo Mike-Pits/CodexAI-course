@@ -1,0 +1,83 @@
+{
+  "topic": "Стандартный лимит ожидания",
+  "sources": [
+    "PUBLIC"
+  ],
+  "note": "По одному запросу на вариант; время зависит от сети, кеша и провайдера. Проверки текста — вспомогательные, не доказательство корректности.",
+  "records": [
+    {
+      "variant": "full_card",
+      "sources": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "context_characters": 926,
+      "answer": "Стандартный бесплатный лимит ожидания на выгрузке — 2 часа. Индивидуальный договор и подписанные дополнения могут менять этот лимит.  \nИсточник: PUBLIC, пункты P2.",
+      "metrics": {
+        "seconds": 0.977,
+        "usage": {
+          "completion_tokens": 43,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens": 348,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 391
+        },
+        "model": "openai/gpt-4.1-mini",
+        "compact": false
+      },
+      "checks": {
+        "mentions_two_hours": true,
+        "mentions_contract_exception": true,
+        "mentions_public_and_p2": true
+      },
+      "actual_external_call": true
+    },
+    {
+      "variant": "relevant_clauses",
+      "sources": [
+        "P2",
+        "P3"
+      ],
+      "context_characters": 397,
+      "answer": "Стандартный бесплатный лимит ожидания на выгрузке — 2 часа. Договор и подписанные дополнения могут менять этот лимит.  \nИсточник: PUBLIC, пункты P2.",
+      "metrics": {
+        "seconds": 0.799,
+        "usage": {
+          "completion_tokens": 41,
+          "completion_tokens_details": {
+            "accepted_prediction_tokens": 0,
+            "audio_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "prompt_tokens": 199,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          },
+          "total_tokens": 240
+        },
+        "model": "openai/gpt-4.1-mini",
+        "compact": true
+      },
+      "checks": {
+        "mentions_two_hours": true,
+        "mentions_contract_exception": true,
+        "mentions_public_and_p2": true
+      },
+      "actual_external_call": true
+    }
+  ]
+}

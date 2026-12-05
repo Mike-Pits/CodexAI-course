@@ -1,0 +1,12 @@
+{
+  "frozen_at_utc": "2026-11-28T14:02:53.595696+00:00",
+  "prompt_sha256": "fe0b408b501c544f463e6afac32f09df3a7b011bd56dc84ad64aeef4b17cbc61",
+  "optimizer_inputs": [
+    "product.json",
+    "prompts/initial.txt",
+    "runs/S1_initial_evaluation.json",
+    "runs/S2_initial_evaluation.json"
+  ],
+  "holdout_in_optimizer_inputs": false,
+  "policy": "После фиксации финальный промпт не редактируется; S3 тестируется только этой версией."
+}

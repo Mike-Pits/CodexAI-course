@@ -1,0 +1,88 @@
+{
+  "browser": "Google Chrome via Playwright",
+  "states": [
+    {
+      "scenario": "S1",
+      "version": "initial",
+      "messages": 8,
+      "score": 4,
+      "desktop": {
+        "width": 1100,
+        "viewport": 1100,
+        "height": 800,
+        "viewportHeight": 800
+      }
+    },
+    {
+      "scenario": "S2",
+      "version": "initial",
+      "messages": 6,
+      "score": 4,
+      "desktop": {
+        "width": 1100,
+        "viewport": 1100,
+        "height": 800,
+        "viewportHeight": 800
+      }
+    },
+    {
+      "scenario": "S1",
+      "version": "final",
+      "messages": 6,
+      "score": 6,
+      "desktop": {
+        "width": 1100,
+        "viewport": 1100,
+        "height": 800,
+        "viewportHeight": 800
+      }
+    },
+    {
+      "scenario": "S2",
+      "version": "final",
+      "messages": 6,
+      "score": 6,
+      "desktop": {
+        "width": 1100,
+        "viewport": 1100,
+        "height": 800,
+        "viewportHeight": 800
+      }
+    },
+    {
+      "scenario": "S3",
+      "version": "final",
+      "messages": 6,
+      "score": 6,
+      "desktop": {
+        "width": 1100,
+        "viewport": 1100,
+        "height": 800,
+        "viewportHeight": 800
+      }
+    }
+  ],
+  "laptop": {
+    "width": 1366,
+    "viewport": 1366,
+    "height": 720,
+    "viewportHeight": 720
+  },
+  "mobile": {
+    "width": 390,
+    "viewport": 390
+  },
+  "page_errors": [],
+  "checks": [
+    "all five scenario/version states",
+    "full dialogue text equality",
+    "score equality",
+    "three criteria per state",
+    "correct prompt in modal",
+    "Escape closes modal",
+    "no initial version on holdout",
+    "initial re-enabled when leaving holdout",
+    "desktop and 720px laptop one screen without overflow",
+    "mobile no horizontal overflow"
+  ]
+}

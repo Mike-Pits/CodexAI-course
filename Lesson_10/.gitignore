@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+lite/qa_verified/
+pro/qa_verified/

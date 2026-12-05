@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "same_vacancy": true,
+    "same_resume": true,
+    "initial_prompt_matches": true,
+    "updated_prompt_matches": true,
+    "same_criteria": true,
+    "before_score_sum": true,
+    "after_score_sum": true,
+    "six_runs": true
+  },
+  "scores": {
+    "before": 6,
+    "after": 6,
+    "maximum": 6
+  },
+  "files_sha256": {
+    "lite/runs/03_sol_evaluate_before.json": "31c2dccc5f994115928eb3ad12adb8b0fbf0fbce98af7c78479f4308888acb28",
+    "lite/runs/05_luna_after.json": "c744e2b5cd607996dbd9ed88912376a91faf2d5c64a8c422f0855715a1a60f6e",
+    "lite/runs/06_sol_evaluate_after.json": "8191774c4faf1819fcf3cb42ccb837e0ad5712228b2a8ff0d91d7bb9252d5ee2",
+    "lite/runs/04_sol_optimize.json": "caa8997f02c143d97bc47a8d33343f9bf4506d77f9a9d45e89b0fc5e748022ff",
+    "lite/runs/01_terra_prepare.json": "a6e9a98d86d119cba52c4e2f49b1453bcd482381afa694dd2da4d8e13b26c24f",
+    "lite/runs/02_luna_before.json": "47c8eda6758151688e341bf31557cc13a1eb380d3647401d7c63180357218a49"
+  },
+  "visual_qa": {
+    "document": "Отчёт Lite.docx",
+    "pages": 4,
+    "all_pages_inspected": true,
+    "document_sha256": "f83b212e147e121d83969e5305c9bb64a828f94dda57be788272b35a6d7ad67c"
+  }
+}
