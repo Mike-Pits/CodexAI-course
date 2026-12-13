@@ -1,0 +1,16 @@
+[
+  {
+    "file": "Lesson_12_Lite.zip",
+    "bytes": 1172969,
+    "sha256": "23cfbd643c034e194716ea59309398cc9dcb34b79e7dff43ea256677d34e2f8c",
+    "crcCheck": true,
+    "secretsFilesExcluded": true
+  },
+  {
+    "file": "Lesson_12_Pro.zip",
+    "bytes": 2050322,
+    "sha256": "881a27f6698e94187dcdb5f07eeda8eb0a9255a0ca94fa1059e6900d492d558a",
+    "crcCheck": true,
+    "secretsFilesExcluded": true
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "name": "confirm",
+    "passed": true
+  },
+  {
+    "name": "reject",
+    "passed": true
+  },
+  {
+    "name": "schedule",
+    "passed": true
+  },
+  {
+    "name": "limit",
+    "passed": true
+  }
+]

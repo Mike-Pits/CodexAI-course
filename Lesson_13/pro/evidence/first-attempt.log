@@ -1,0 +1,7 @@
+{"id":"8971e4a1-1878-4c8c-be62-d362f7e66c18","status":"error","error":"Модель завершила ответ без проверенного плана: Поскольку проверка и подготовка плана не завершены из-за отсутствия необходимых данных, я не могу предоставить окончательный план. Пожалуйста, убедитесь, что функции `check_intervals` и `prepare_plan` возвращают корректные данные с полями `placements`, `unplaced` и `explanation`. После этого я смогу продолжить и предоставить вам подробный план дня.","steps":6}
+FAIL confirm: Expected values to be strictly equal:
++ actual - expected
+
++ 'error'
+- 'awaiting_confirmation'
+

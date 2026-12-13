@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "kind": "pro",
+  "freshHistory": true,
+  "seedData": true,
+  "http": true,
+  "dependencies": "exact installed lockfile dependencies reused via temporary symlink"
+}

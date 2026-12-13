@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": [
+    "Stale proposal rejected without calendar write",
+    "Unchanged scheduled plan reports current, no write",
+    "Reordered JSON keys accepted for same verified plan"
+  ],
+  "unchangedReport": "План актуален, перепланирование не требуется",
+  "restored": true
+}

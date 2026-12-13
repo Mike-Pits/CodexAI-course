@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "checks": [
+    "Data identical after process restart",
+    "Run IDs, statuses, step counts and scheduled times persisted"
+  ]
+}

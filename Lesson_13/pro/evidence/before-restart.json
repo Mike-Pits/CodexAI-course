@@ -1,0 +1,142 @@
+{
+  "data": {
+    "date": "2026-12-15",
+    "timezone": "Europe/Moscow",
+    "tasks": [
+      {
+        "id": 1,
+        "name": "Подготовить отчёт",
+        "duration": 90,
+        "priority": "Высокий",
+        "deadline": "13:00"
+      },
+      {
+        "id": 2,
+        "name": "Подготовить презентацию",
+        "duration": 120,
+        "priority": "Высокий",
+        "deadline": "18:00"
+      },
+      {
+        "id": 3,
+        "name": "Ответить на письма",
+        "duration": 30,
+        "priority": "Средний",
+        "deadline": "18:00"
+      },
+      {
+        "id": 4,
+        "name": "Обновить инструкцию",
+        "duration": 60,
+        "priority": "Низкий",
+        "deadline": "18:00"
+      }
+    ],
+    "events": [
+      {
+        "id": "fixed1",
+        "name": "Встреча с командой",
+        "start": "10:00",
+        "end": "11:00",
+        "fixed": true
+      },
+      {
+        "id": "fixed2",
+        "name": "Обед",
+        "start": "13:00",
+        "end": "14:00",
+        "fixed": true
+      },
+      {
+        "id": "fixed3",
+        "name": "Встреча с клиентом",
+        "start": "14:00",
+        "end": "15:00",
+        "fixed": true
+      }
+    ]
+  },
+  "runs": [
+    {
+      "id": "8971e4a1-1878-4c8c-be62-d362f7e66c18",
+      "status": "error",
+      "steps": 6
+    },
+    {
+      "id": "f65e6321-a3d0-4019-b53b-88175f7a6c62",
+      "status": "error",
+      "steps": 4
+    },
+    {
+      "id": "f2ea4da3-9828-4fa5-b715-bbfd73731852",
+      "status": "error",
+      "steps": 5
+    },
+    {
+      "id": "985365b3-9a55-458f-a972-a6a03feb39fb",
+      "status": "error",
+      "steps": 5
+    },
+    {
+      "id": "39eb5293-05ea-4fb2-83ab-439d7da29837",
+      "status": "completed",
+      "steps": 4
+    },
+    {
+      "id": "d2060232-d836-445b-bf2c-284c20b7b674",
+      "status": "error",
+      "steps": 5
+    },
+    {
+      "id": "1372ae16-6975-4962-883b-be089293f8f2",
+      "status": "completed",
+      "steps": 4
+    },
+    {
+      "id": "adb8cf52-bbea-43db-a827-47825868545c",
+      "status": "rejected",
+      "steps": 4
+    },
+    {
+      "id": "30756429-dfba-421b-950b-ebe84c38a2cb",
+      "status": "completed",
+      "steps": 4
+    },
+    {
+      "id": "055d0c8c-d59a-4688-a0f8-94ef769329a4",
+      "status": "completed",
+      "steps": 4
+    },
+    {
+      "id": "798c3f1c-b6e5-4f70-8954-a69d993e2c69",
+      "status": "completed",
+      "steps": 4
+    },
+    {
+      "id": "ebb81555-02ef-4813-9c36-9ec082b625ce",
+      "status": "rejected",
+      "steps": 4
+    },
+    {
+      "id": "ca9bfb85-68e6-43ba-8443-a5090bb5b5cb",
+      "status": "completed",
+      "steps": 4
+    },
+    {
+      "id": "8bcc2ffa-aba9-4118-aad0-74d47ab312b5",
+      "status": "completed",
+      "steps": 4,
+      "scheduledAt": "2026-12-13T16:23:28.275Z"
+    },
+    {
+      "id": "64574f6c-23b2-44f5-998d-37d897e2f49e",
+      "status": "error",
+      "steps": 1
+    },
+    {
+      "id": "6dd8a52f-a533-4071-ac28-12216ea86881",
+      "status": "completed",
+      "steps": 4
+    }
+  ]
+}

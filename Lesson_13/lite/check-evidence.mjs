@@ -1,0 +1,11 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const read=async n=>JSON.parse(await readFile(`lite/evidence/${n}.json`,'utf8'));
+const before=(await read('confirm-before')).data,after=(await read('confirm-after')).data;
+assert.deepEqual(after,[before[0],[1,'Альфа','Открыта',10,'Позвонить клиенту','Высокий'],[2,'Бета','Открыта',2,'Связаться с клиентом','Высокий'],before[3],before[4],[5,'Эпсилон','Открыта',8,'Связаться с клиентом','Высокий']]);
+assert.deepEqual((await read('reject')).data,before);
+assert.deepEqual((await read('schedule-before')).data,before);
+assert.deepEqual((await read('schedule-after')).data,after);
+assert.deepEqual((await read('limit')).data,before);
+const r=(await read('schedule-before')).runs.at(-1);assert.equal(r.status,'awaiting_confirmation');assert.ok(Date.parse(r.trace.find(t=>t.time).time)>=Date.parse(r.scheduledAt));
+await writeFile('lite/evidence/independent-check.json',JSON.stringify({passed:true,checks:['Exact 36 cells after confirmation','Gamma and Delta unchanged','Rejection unchanged','Scheduled analysis before approval unchanged','Scheduled approved result exact','Limit unchanged','Scheduled MCP read starts after deadline']},null,2));console.log('Independent Lite evidence passed');

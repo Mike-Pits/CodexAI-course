@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "Fixed events and all task fields unchanged",
+    "Approved placements match saved events",
+    "No duplicate event IDs or task IDs",
+    "No overlaps",
+    "Durations, deadlines and working hours",
+    "Every task accounted for",
+    "Rejection and limit unchanged",
+    "All 5 tasks fit urgent scenario",
+    "420 minutes overload reported",
+    "Scheduled start after requested time exactly once"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "lesson-12-agents",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start:lite": "node shared/server.mjs lite",
+    "start:pro": "node shared/server.mjs pro",
+    "test:lite": "node shared/verify.mjs lite",
+    "test:pro": "node shared/verify.mjs pro"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "dotenv": "^18.0.10"
+  }
+}

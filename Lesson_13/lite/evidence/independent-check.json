@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "Exact 36 cells after confirmation",
+    "Gamma and Delta unchanged",
+    "Rejection unchanged",
+    "Scheduled analysis before approval unchanged",
+    "Scheduled approved result exact",
+    "Limit unchanged",
+    "Scheduled MCP read starts after deadline"
+  ]
+}

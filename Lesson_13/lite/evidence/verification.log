@@ -1,0 +1,8 @@
+{"id":"7335ba16-2f49-4bf7-836b-544225be83c8","status":"awaiting_confirmation","steps":2}
+PASS confirm
+{"id":"5ee3cc6d-73e2-47b0-9ed0-b00870c8584e","status":"awaiting_confirmation","steps":2}
+PASS reject
+PASS schedule
+{"id":"1f4e605c-1141-4f54-943b-3c68b658d097","status":"error","error":"Достигнут лимит обращений к модели. План не завершён; несогласованные изменения не применены.","steps":1}
+PASS limit
+[{"name":"confirm","passed":true},{"name":"reject","passed":true},{"name":"schedule","passed":true},{"name":"limit","passed":true}]

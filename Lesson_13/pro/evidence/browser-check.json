@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "viewports": [
+    1366,
+    390
+  ],
+  "noPageErrors": true,
+  "noHorizontalOverflow": true,
+  "taskFormAndReset": "passed"
+}

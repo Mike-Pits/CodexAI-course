@@ -1,0 +1,26 @@
+[
+  {
+    "name": "confirm",
+    "passed": true
+  },
+  {
+    "name": "reject",
+    "passed": true
+  },
+  {
+    "name": "urgent",
+    "passed": true
+  },
+  {
+    "name": "overload",
+    "passed": true
+  },
+  {
+    "name": "schedule",
+    "passed": true
+  },
+  {
+    "name": "limit",
+    "passed": true
+  }
+]

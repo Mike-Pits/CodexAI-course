@@ -1,0 +1,15 @@
+{"id":"1372ae16-6975-4962-883b-be089293f8f2","status":"awaiting_confirmation","steps":4}
+PASS confirm
+{"id":"adb8cf52-bbea-43db-a827-47825868545c","status":"awaiting_confirmation","steps":4}
+PASS reject
+{"id":"30756429-dfba-421b-950b-ebe84c38a2cb","status":"awaiting_confirmation","steps":4}
+{"id":"055d0c8c-d59a-4688-a0f8-94ef769329a4","status":"awaiting_confirmation","steps":4}
+PASS urgent
+{"id":"798c3f1c-b6e5-4f70-8954-a69d993e2c69","status":"awaiting_confirmation","steps":4}
+{"id":"ebb81555-02ef-4813-9c36-9ec082b625ce","status":"awaiting_confirmation","steps":4}
+PASS overload
+{"id":"ca9bfb85-68e6-43ba-8443-a5090bb5b5cb","status":"awaiting_confirmation","steps":4}
+PASS schedule
+{"id":"64574f6c-23b2-44f5-998d-37d897e2f49e","status":"error","error":"Достигнут лимит обращений к модели. План не завершён; несогласованные изменения не применены.","steps":1}
+PASS limit
+[{"name":"confirm","passed":true},{"name":"reject","passed":true},{"name":"urgent","passed":true},{"name":"overload","passed":true},{"name":"schedule","passed":true},{"name":"limit","passed":true}]

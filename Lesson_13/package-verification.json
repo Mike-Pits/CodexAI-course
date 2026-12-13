@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "kind": "lite",
+      "passed": true,
+      "freshHistory": true,
+      "seedData": true,
+      "http": true,
+      "dependencies": "exact installed lockfile dependencies reused via temporary symlink"
+    },
+    {
+      "kind": "pro",
+      "passed": true,
+      "freshHistory": true,
+      "seedData": true,
+      "http": true,
+      "dependencies": "exact installed lockfile dependencies reused via temporary symlink"
+    }
+  ]
+}
